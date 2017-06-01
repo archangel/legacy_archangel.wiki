@@ -1,1 +1,1 @@
-Welcome to the archangel wiki!
+Welcome to the Archangel wiki!
